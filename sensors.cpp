@@ -18,6 +18,9 @@ void sensorsInit() {
 bool edgeL() { return digitalRead(IR_L) == EDGE_LEVEL; }
 bool edgeR() { return digitalRead(IR_R) == EDGE_LEVEL; }
 
+bool edgeL() { return false; }
+bool edgeR() { return false; }
+
 
 //measure distanse to target
 static int pingCm(int trig, int echo) {
